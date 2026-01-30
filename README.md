@@ -25,5 +25,5 @@ Each league is processed asynchronously.
 `mvn clean package`
 
 ### Run
-`java -cp target/classes org.example.Main` 
+`mvn -q exec:java -Dexec.mainClass=org.example.Main` 
 
